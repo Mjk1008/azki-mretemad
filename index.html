@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="rightPanel"></div>
+
+  <!-- Scene 1: yellow mini (original) -->
+  <div id="mascotWrap">
+    <img id="mascot" src="mretemad.png" alt="آذکی" />
+    <div id="flash"></div>
+    <img class="heart" id="heart-left"  src="ghalb.png" alt="" />
+    <img class="heart" id="heart-right" src="ghalb.png" alt="" />
+    <img class="head-heart" id="hh1" src="ghalb.png" alt="" />
+    <img class="head-heart" id="hh2" src="ghalb.png" alt="" />
+    <img class="head-heart" id="hh3" src="ghalb.png" alt="" />
+    <img class="head-heart" id="hh4" src="ghalb.png" alt="" />
+    <img class="head-heart" id="hh5" src="ghalb.png" alt="" />
+  </div>
+
+  <!-- Scene 2: green Jeep — hearts baked into PNG on headlights -->
+  <div id="mascotWrap2">
+    <img id="mascot2" src="mascot-green.png" alt="آذکی" />
+    <img class="head-heart2" id="hh21" src="ghalb.png" alt="" />
+    <img class="head-heart2" id="hh22" src="ghalb.png" alt="" />
+    <img class="head-heart2" id="hh23" src="ghalb.png" alt="" />
+    <img class="head-heart2" id="hh24" src="ghalb.png" alt="" />
+    <img class="head-heart2" id="hh25" src="ghalb.png" alt="" />
+  </div>
+
+  <!-- Scene 3: silver convertible — hearts baked into PNG on headlights -->
+  <div id="mascotWrap3">
+    <img id="mascot3" src="mascot-toosi.png" alt="آذکی" />
+    <img class="head-heart3" id="hh31" src="ghalb.png" alt="" />
+    <img class="head-heart3" id="hh32" src="ghalb.png" alt="" />
+    <img class="head-heart3" id="hh33" src="ghalb.png" alt="" />
+    <img class="head-heart3" id="hh34" src="ghalb.png" alt="" />
+    <img class="head-heart3" id="hh35" src="ghalb.png" alt="" />
+  </div>
+
+  <!-- Transition car GIF — slides across during scene changes -->
+  <img id="carSlide" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+
+  <div id="copy1">بیمه رو بی‌دردسر</div>
+  <div id="copy2">با ازکی قسطی بخر</div>
+
+  <div id="ctaLogoRow">
+    <img id="logo" src="azki-logo.png" alt="azki" />
+    <div id="cta">
+      <span>خرید بیمه</span>
+      <div id="ctaShine"></div>
+    </div>
+  </div>
+
+  <script src="gsap.min.js"></script>
+  <script src="tags.js"></script>
+  <script src="script.js"></script>
+  <script>(function(){function gp(n){n=n.replace(/[\[]/,'\\[').replace(/[\]]/,'\\]');var r=new RegExp('[\\?&]'+n+'=([^&#]*)');var x=r.exec(location.search);return x===null?'':decodeURIComponent(x[1].replace(/\+/g,' '));}var cu=gp('click_url');if(cu){document.addEventListener('click',function(){window.open(cu,'_blank');});}})();</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "format": "bb-150",
+  "meta": {
+    "brand": "Azki",
+    "scenario": "mretemad — Confident Embrace — car insurance comparison",
+    "width": 400,
+    "height": 150,
+    "duration": 23000,
+    "loopTrigger": "timeline.onComplete",
+    "treatment": "Confident Embrace — mascot cradles car as signature moment",
+    "coverageSchedule": [
+      { "scene": 1, "from": 0.0, "to": 4.0, "bgCoverage": "~14%", "note": "valley — panel hidden, car GIF only" },
+      { "scene": 2, "from": 4.0, "to": 9.0, "bgCoverage": "~46%" },
+      { "scene": 3, "from": 9.0, "to": 15.0, "bgCoverage": "~46%" },
+      { "scene": 4, "from": 15.0, "to": 23.0, "bgCoverage": "~46%" }
+    ],
+    "averageCoverage": "~41.7% (weighted)",
+    "curveShape": "14 → 46 → 46 → 46 = valley + plateau"
+  },
+  "elements": [
+    { "id": "panel",     "tag": "div", "style": { "position": "absolute", "right": "5px",  "top": "28px", "width": "245px", "height": "112px", "zIndex": 1 } },
+    { "id": "logoBadge", "tag": "div", "style": { "position": "absolute", "right": "10px", "top": "5px",  "height": "28px", "zIndex": 30 } },
+    { "id": "carGif",    "tag": "img", "style": { "position": "absolute", "left": "16px",  "top": "72px", "width": "120px", "height": "105px", "zIndex": 15 } },
+    { "id": "mascot",    "tag": "img", "style": { "position": "absolute", "left": "0",     "top": "-22px","width": "110px", "height": "172px", "zIndex": 18 } },
+    { "id": "heart",     "tag": "img", "style": { "position": "absolute", "left": "55px",  "top": "72px", "width": "24px",  "height": "24px",  "zIndex": 20 } },
+    { "id": "headlineA", "tag": "div", "style": { "position": "absolute", "right": "18px", "top": "52px", "width": "190px", "fontSize": "21px", "zIndex": 22 } },
+    { "id": "headlineB", "tag": "div", "style": { "position": "absolute", "right": "18px", "top": "44px", "width": "190px", "fontSize": "16px", "zIndex": 22 } },
+    { "id": "subhead",   "tag": "div", "style": { "position": "absolute", "right": "18px", "top": "100px","width": "185px", "fontSize": "11px", "zIndex": 22 } },
+    { "id": "cta",       "tag": "div", "style": { "position": "absolute", "right": "10px", "top": "108px","width": "122px", "height": "28px",  "zIndex": 35 } }
+  ],
+  "animations": [
+    { "id": "car-enter",      "target": "carGif",    "type": "fromTo", "enterAt": 0.1,  "duration": 0.7,  "from": { "opacity": 0, "x": 380 } },
+    { "id": "car-exit",       "target": "carGif",    "type": "to",     "enterAt": 3.4,  "duration": 0.45, "to": { "x": -180, "opacity": 0 } },
+    { "id": "panel-in",       "target": "panel",     "type": "to",     "enterAt": 3.9,  "duration": 0.55 },
+    { "id": "mascot-in",      "target": "mascot",    "type": "fromTo", "enterAt": 4.0,  "duration": 0.65, "from": { "opacity": 0, "scale": 0.55 } },
+    { "id": "logo-in",        "target": "logoBadge", "type": "fromTo", "enterAt": 4.1,  "duration": 0.45, "from": { "opacity": 0, "y": -14 } },
+    { "id": "headlineA-in",   "target": "headlineA", "type": "fromTo", "enterAt": 4.6,  "duration": 0.45, "from": { "opacity": 0, "x": 16 } },
+    { "id": "headlineA-out",  "target": "headlineA", "type": "to",     "enterAt": 8.5,  "duration": 0.28 },
+    { "id": "headlineB-in",   "target": "headlineB", "type": "fromTo", "enterAt": 9.0,  "duration": 0.45, "from": { "opacity": 0, "x": 14 } },
+    { "id": "subhead-in",     "target": "subhead",   "type": "fromTo", "enterAt": 9.6,  "duration": 0.4,  "from": { "opacity": 0, "y": 8 } },
+    { "id": "heart-in",       "target": "heart",     "type": "fromTo", "enterAt": 10.2, "duration": 0.38, "from": { "opacity": 0, "scale": 0 } },
+    { "id": "heart-float",    "target": "heart",     "type": "to",     "enterAt": 11.4, "duration": 0.75, "to": { "y": -22, "opacity": 0 } },
+    { "id": "headlineB-out",  "target": "headlineB", "type": "to",     "enterAt": 14.5, "duration": 0.28 },
+    { "id": "subhead-up",     "target": "subhead",   "type": "to",     "enterAt": 14.8, "duration": 0.35, "to": { "y": -28 } },
+    { "id": "cta-in",         "target": "cta",       "type": "fromTo", "enterAt": 15.2, "duration": 0.48, "from": { "opacity": 0, "scale": 0.78 } },
+    { "id": "cta-pulse",      "target": "cta",       "type": "pulse",  "enterAt": 15.8, "repeat": -1 }
+  ],
+  "tracking": [
+    { "event": "VISIT_SLIDE01", "at": 0.1 },
+    { "event": "VISIT_SLIDE02", "at": 4.0 },
+    { "event": "VISIT_SLIDE03", "at": 9.0 },
+    { "event": "VISIT_SLIDE04", "at": 15.2 },
+    { "event": "CLICK1", "trigger": "cta click" },
+    { "event": "CLICK2", "trigger": "logoBadge click" },
+    { "event": "LOOP",   "at": 23.0 }
+  ]
+}
